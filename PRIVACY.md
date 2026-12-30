@@ -24,6 +24,6 @@ Data is scoped per chat — photos indexed in one chat are never searchable from
 
 Tap **🗑️ Delete** on any photo shown in a search result (`/find` or `/favorites`) — only the person who originally sent that photo can delete it. This immediately and permanently removes it from the bot's index; it will no longer show up in searches. The original photo message in the chat itself is untouched (the bot doesn't have permission to delete Telegram messages).
 
-## Third parties
+## Third parties 
 
 Photo processing (OCR and CLIP embeddings) runs locally on the bot's own server — no third-party AI service ever receives your photos. The bot uses Telegram's Bot API to send/receive messages, which is subject to [Telegram's own Privacy Policy](https://telegram.org/privacy).
